@@ -1,0 +1,24 @@
+config_version=4
+engine_name="Godot Engine"
+features="4"
+
+[application]
+config/name="mobile2.global Offline"
+config/icon="res://icon.svg"
+run/main_scene="res://main.tscn"
+
+[display]
+window/virtual_keyboard/enabled=true
+window/virtual_keyboard/show_on_focus=true
+window/virtual_keyboard/hide_on_input=false
+window/per_pixel_transparency/enabled=false
+window/per_pixel_transparency/allowed=false
+window/vsync/via_compositor=false
+window/vsync/vsync_mode=0
+
+[rendering]
+renderer/rendering_method="forward_plus"
+renderer/rendering_method/forward_plus/mobile_msaa=0
+
+[input]
+touch_screen_emulation/enabled=true
