@@ -1,2 +1,21 @@
-# mobile2-global-offline
-Godot 4 offline mobile game clone of mobile2.global
+# mobile2.global Offline
+
+لعبة Godot 4 أوفلاين بالكامل للموبايل (أندرويد/iOS) مستوحاة من mobile2.global.
+
+## كيفية التشغيل
+1. حمل Godot Engine 4.x.
+2. افتح هذا المجلد كمشروع في Godot.
+3. افتح `main.tscn` واضغط Run Scene (F5).
+4. اللعبة تعمل باللمس أو الماوس — لمس الشاشة لتحريك اللاعب وتجنب الأعداء الحمراء.
+
+## الملفات
+- `project.godot` — إعدادات المشروع
+- `main.tscn` — المشهد الرئيسي
+- `player.gd` — منطق تحريك اللاعب
+- `game.gd` — إدارة اللعبة، الأعداء، النقاط، والصحة
+
+## التصدير للموبايل
+اذهب إلى Project > Export > أضف preset لـ Android أو iOS ثم اضغط Export Project.
+
+## ملاحظة
+اللعبة أوفلاين بالكامل ولا تحتاج إنترنت للتشغيل.
